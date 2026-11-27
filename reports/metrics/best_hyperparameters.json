@@ -1,0 +1,13 @@
+{
+    "Tuned_Logistic_Regression": {
+        "classifier__C": 1,
+        "classifier__class_weight": null
+    },
+    "Tuned_Random_Forest": {
+        "classifier__class_weight": null,
+        "classifier__max_depth": 10,
+        "classifier__min_samples_leaf": 30,
+        "classifier__min_samples_split": 10,
+        "classifier__n_estimators": 200
+    }
+}

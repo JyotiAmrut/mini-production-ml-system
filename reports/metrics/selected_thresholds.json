@@ -1,0 +1,12 @@
+{
+    "Tuned_Logistic_Regression": {
+        "Default_Threshold": 0.5,
+        "Maximum_Macro_F1": 0.5028656555746115,
+        "Business_Threshold": 0.4511432588239544
+    },
+    "Tuned_Random_Forest": {
+        "Default_Threshold": 0.5,
+        "Maximum_Macro_F1": 0.3880220146642482,
+        "Business_Threshold": 0.411424143936983
+    }
+}

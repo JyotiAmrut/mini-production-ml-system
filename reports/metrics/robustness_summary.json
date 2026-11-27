@@ -1,0 +1,63 @@
+{
+    "model_version": "1.0.0",
+    "test_data_type": "Synthetic",
+    "total_scenarios": 27,
+    "passed": 27,
+    "failed": 0,
+    "pass_rate_percent": 100.0,
+    "reference_churn_score": 0.6938883282393177,
+    "reference_prediction": 1,
+    "successful_valid_perturbations": 16,
+    "invalid_requests_tested": 10,
+    "invalid_requests_correctly_rejected": 10,
+    "mean_absolute_score_change": 0.09467164692187235,
+    "maximum_absolute_score_change": 0.29204558567753525,
+    "classification_changes": 1,
+    "score_sensitivity_threshold": 0.1,
+    "sensitivity_flags": 6,
+    "http_status_counts": {
+        "200": 17,
+        "422": 10
+    },
+    "service_healthy_after_tests": true,
+    "reference_prediction_reproduced": true,
+    "category_summary": [
+        {
+            "category": "Reference",
+            "total": 1,
+            "passed": 1,
+            "failed": 0
+        },
+        {
+            "category": "Missing Values",
+            "total": 6,
+            "passed": 6,
+            "failed": 0
+        },
+        {
+            "category": "Unseen Categories",
+            "total": 4,
+            "passed": 4,
+            "failed": 0
+        },
+        {
+            "category": "Extreme Valid Values",
+            "total": 6,
+            "passed": 6,
+            "failed": 0
+        },
+        {
+            "category": "Invalid Inputs",
+            "total": 8,
+            "passed": 8,
+            "failed": 0
+        },
+        {
+            "category": "Malformed Requests",
+            "total": 2,
+            "passed": 2,
+            "failed": 0
+        }
+    ],
+    "overall_status": "PASS"
+}

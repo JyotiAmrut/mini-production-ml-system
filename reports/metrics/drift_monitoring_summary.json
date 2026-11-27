@@ -1,0 +1,85 @@
+{
+    "model_version": "1.0.0",
+    "monitoring_type": "Controlled drift simulation",
+    "data_source": "Non-overlapping training data subsets",
+    "reference_records": 3000,
+    "current_records": 1930,
+    "random_state": 42,
+    "psi_warning_threshold": 0.1,
+    "psi_critical_threshold": 0.25,
+    "ks_alpha": 0.05,
+    "ks_multiple_testing_correction": "Holm",
+    "psi_smoothing_epsilon": 1e-06,
+    "scenario_summary": {
+        "Control": {
+            "input_features_monitored": 19,
+            "stable_features": 19,
+            "warning_features": 0,
+            "critical_features": 0,
+            "critical_feature_names": [],
+            "ks_significant_features": [],
+            "maximum_feature_psi": 0.013632347402847187,
+            "score_psi": 0.01180516170617434,
+            "score_psi_status": "STABLE",
+            "score_ks_statistic": 0.025359240069084632,
+            "score_ks_adjusted_p_value": 1.0,
+            "score_ks_status": "NOT_SIGNIFICANT"
+        },
+        "Simulated Drift": {
+            "input_features_monitored": 19,
+            "stable_features": 13,
+            "warning_features": 1,
+            "critical_features": 5,
+            "critical_feature_names": [
+                "tenure",
+                "TechSupport",
+                "PaymentMethod",
+                "MonthlyCharges",
+                "TotalCharges"
+            ],
+            "ks_significant_features": [
+                "tenure",
+                "MonthlyCharges",
+                "TotalCharges"
+            ],
+            "maximum_feature_psi": 3.6441369514184005,
+            "score_psi": 0.14687627766723488,
+            "score_psi_status": "WARNING",
+            "score_ks_statistic": 0.12958376511226255,
+            "score_ks_adjusted_p_value": 2.3988109096346463e-17,
+            "score_ks_status": "SIGNIFICANT"
+        }
+    },
+    "prediction_summary": [
+        {
+            "Population": "Reference",
+            "Records": 3000,
+            "Mean_Churn_Score": 0.26449990679934493,
+            "Median_Churn_Score": 0.20784328921150014,
+            "Std_Churn_Score": 0.21976075925008684,
+            "Flagged_Customers": 779,
+            "Flagged_Rate": 0.25966666666666666,
+            "Decision_Threshold": 0.411424143936983
+        },
+        {
+            "Population": "Control",
+            "Records": 1930,
+            "Mean_Churn_Score": 0.2684691357435113,
+            "Median_Churn_Score": 0.21538841938976194,
+            "Std_Churn_Score": 0.22328506368603845,
+            "Flagged_Customers": 520,
+            "Flagged_Rate": 0.2694300518134715,
+            "Decision_Threshold": 0.411424143936983
+        },
+        {
+            "Population": "Simulated Drift",
+            "Records": 1930,
+            "Mean_Churn_Score": 0.316372995259369,
+            "Median_Churn_Score": 0.26829193582814026,
+            "Std_Churn_Score": 0.21851801361915885,
+            "Flagged_Customers": 634,
+            "Flagged_Rate": 0.32849740932642485,
+            "Decision_Threshold": 0.411424143936983
+        }
+    ]
+}

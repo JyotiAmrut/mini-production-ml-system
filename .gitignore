@@ -1,0 +1,118 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# macOS system files
+.DS_Store
+
+# Editor settings and temporary files
+.vscode/
+.idea/
+*~
+*.swp
+*.tmp
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Testing and coverage files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Sensitive information
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Raw and processed datasets
+data/raw/*
+data/processed/*
+
+# Preserve directory placeholders
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Runtime logs
+*.log
+logs/
+
+# Credentials and authentication
+.kaggle/
+kaggle.json
+.kagglehub/
+credentials.json
+secrets/
+*.token
+
+# Personal and academic documents
+*.pdf
+*.docx
+*.xlsx
+
+# Local configuration
+.envrc
+*.local
+# Local model artifacts and detailed threshold results
+artifacts/*.joblib
+artifacts/model_metadata.json
+reports/metrics/threshold_search_results.csv
+
+# Protect all local datasets
+/data/*
+!/data/raw/
+!/data/processed/
+
+# Protect all generated model artifacts
+/artifacts/*
+!/artifacts/.gitkeep
+
+# Additional sensitive files
+*.pkl
+*.pickle
+*.parquet
+*.db
+*.sqlite
+*.sqlite3
+*.zip
+*.tar
+*.gz
+*.p12
+*.pfx
+*.ipynb
+
+# Local privacy audit reports
+privacy_audit_report.txt
+# Publication allowlist for generated reports
+/reports/metrics/*
+!/reports/metrics/.gitkeep
+!/reports/metrics/baseline_model_metrics.csv
+!/reports/metrics/hyperparameter_tuning_summary.csv
+!/reports/metrics/best_hyperparameters.json
+!/reports/metrics/selected_thresholds.json
+!/reports/metrics/final_model_config.json
+!/reports/metrics/final_model_evaluation.csv
+!/reports/metrics/automated_test_summary.json
+!/reports/metrics/inference_benchmark_summary.json
+!/reports/metrics/robustness_summary.json
+!/reports/metrics/drift_monitoring_summary.json
+!/reports/metrics/monitoring_decision_summary.json
+
+/reports/figures/*
+!/reports/figures/.gitkeep
+!/reports/figures/categorical_churn_analysis.png
+!/reports/figures/final_test_confusion_matrix.png
+!/reports/figures/final_roc_curve.png
+!/reports/figures/final_precision_recall_curve.png
+!/reports/figures/inference_latency_percentiles.png
+!/reports/figures/robustness_score_sensitivity.png
+!/reports/figures/drift_psi_comparison.png
+!/reports/figures/drift_prediction_distribution.png

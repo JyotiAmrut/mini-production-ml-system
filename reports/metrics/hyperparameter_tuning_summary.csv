@@ -1,0 +1,3 @@
+Model,Configurations,CV_Folds,CV_Train_AP,CV_Validation_AP,CV_AP_Std,CV_AP_Gap,CV_ROC_AUC,CV_Macro_F1,Tuning_Time_Seconds,Refit_Time_Seconds
+Tuned_Logistic_Regression,8,5,0.667698,0.660421,0.019545,0.007277,0.844241,0.731977,8.335151,0.109589
+Tuned_Random_Forest,96,5,0.710338,0.669134,0.015218,0.041204,0.84703,0.712013,202.627412,0.848692

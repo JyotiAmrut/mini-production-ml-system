@@ -1,0 +1,104 @@
+{
+    "model_version": "1.0.0",
+    "monitoring_mode": "Offline policy evaluation",
+    "threshold_policy": {
+        "success_rate": {
+            "warning": 99.0,
+            "critical": 95.0,
+            "direction": "lower"
+        },
+        "p50_ms": {
+            "warning": 50.0,
+            "critical": 100.0,
+            "direction": "higher"
+        },
+        "p95_ms": {
+            "warning": 100.0,
+            "critical": 200.0,
+            "direction": "higher"
+        },
+        "p99_ms": {
+            "warning": 200.0,
+            "critical": 400.0,
+            "direction": "higher"
+        },
+        "psi": {
+            "warning": 0.1,
+            "critical": 0.25,
+            "direction": "higher"
+        },
+        "missing_rate_change": {
+            "warning": 0.05,
+            "critical": 0.1,
+            "direction": "higher"
+        },
+        "unseen_category_rate": {
+            "warning": 0.01,
+            "critical": 0.05,
+            "direction": "higher"
+        },
+        "flagged_rate_change": {
+            "warning": 0.05,
+            "critical": 0.1,
+            "direction": "higher"
+        },
+        "precision": {
+            "warning": 0.6,
+            "critical": 0.5,
+            "direction": "lower"
+        },
+        "recall": {
+            "warning": 0.55,
+            "critical": 0.45,
+            "direction": "lower"
+        }
+    },
+    "scenario_summary": [
+        {
+            "scenario": "Historical Test Evidence",
+            "total_checks": 8,
+            "normal_checks": 8,
+            "warning_checks": 0,
+            "critical_checks": 0,
+            "overall_severity": "NORMAL",
+            "recommended_decision": "TEST_EVIDENCE_ACCEPTABLE"
+        },
+        {
+            "scenario": "Control",
+            "total_checks": 56,
+            "normal_checks": 56,
+            "warning_checks": 0,
+            "critical_checks": 0,
+            "overall_severity": "NORMAL",
+            "recommended_decision": "CONTINUE_NORMAL_OPERATION"
+        },
+        {
+            "scenario": "Simulated Drift",
+            "total_checks": 56,
+            "normal_checks": 46,
+            "warning_checks": 3,
+            "critical_checks": 7,
+            "overall_severity": "CRITICAL",
+            "recommended_decision": "PAUSE_AUTOMATED_RETENTION_PENDING_REVIEW"
+        }
+    ],
+    "total_alerts": 10,
+    "live_monitoring_enabled": false,
+    "automatic_fallback_enabled": false,
+    "production_model_performance": {
+        "status": "PENDING_OBSERVED_LABELS",
+        "metrics": [
+            "Precision",
+            "Recall",
+            "Average Precision",
+            "Macro F1"
+        ]
+    },
+    "limitations": [
+        "System metrics are historical benchmark evidence.",
+        "Population drift is artificially simulated.",
+        "Operational decisions are recommendations only.",
+        "No automatic model retraining is performed.",
+        "No individual customer records are exported."
+    ]
+}
